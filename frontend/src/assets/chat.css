@@ -1,0 +1,99 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* MAIN LAYOUT */
+.chat-layout {
+  display: flex;
+  height: 100vh;
+  background-color: #f0f2f5;
+}
+
+/* LEFT CONTACT LIST */
+.chat-list {
+  width: 30%;
+  background-color: #ffffff;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+.chat-list div {
+  padding: 15px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.chat-list div:hover {
+  background-color: #f5f5f5;
+}
+
+/* RIGHT CHAT BOX */
+.chat-box {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  background-color: #006e5a;
+  background-size: cover;
+}
+
+/* MESSAGES AREA */
+.messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* MESSAGE BUBBLES */
+.me {
+  align-self: flex-end;
+  background-color: #dcf8c6;
+  padding: 10px 14px;
+  border-radius: 10px 10px 0 10px;
+  margin-bottom: 10px;
+  max-width: 60%;
+}
+
+.them {
+  align-self: flex-start;
+  background-color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 10px 10px 10px 0;
+  margin-bottom: 10px;
+  max-width: 60%;
+}
+
+/* INPUT AREA */
+.input {
+  display: flex;
+  padding: 10px;
+  background-color: #f0f2f5;
+  border-top: 1px solid #ddd;
+}
+
+.input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  background-color: #008069;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.input button:hover {
+  background-color: #006e5a;
+}

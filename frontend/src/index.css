@@ -1,0 +1,44 @@
+body { margin: 0; font-family: sans-serif; }
+
+
+.landing {
+height: 100vh;
+background: linear-gradient(135deg, #25D366, #128C7E);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+color: white;
+}
+
+
+.landing button {
+padding: 12px 30px;
+border-radius: 25px;
+border: none;
+background: white;
+color: #128C7E;
+font-weight: bold;
+}
+
+
+.navbar {
+height: 60px;
+background: #075E54;
+color: white;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 15px;
+}
+
+
+.chat-list {
+padding: 10px;
+}
+
+
+.chat-item {
+padding: 15px;
+border-bottom: 1px solid #eee;
+}

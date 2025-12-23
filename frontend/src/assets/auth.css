@@ -1,0 +1,23 @@
+.auth-card {
+  width: 350px;
+  margin: 100px auto;
+  padding: 24px;
+  background: #111;
+  border-radius: 12px;
+  color: white;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  background: #25d366;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
